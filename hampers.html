@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hampers | Artisian Treats</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Artisian Treats</a>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collection.html">Chocolates</a></li>
+                <li><a href="hampers.html" class="active">Hampers</a></li>
+                <li><a href="who-we-serve.html">Who We Serve</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <span class="section-tag">Premium Gifting</span>
+                <h1 class="page-title">Luxury Hampers</h1>
+                <p class="page-subtitle">Curated collections of our finest chocolates, elegantly packaged for memorable gifting experiences</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Hampers Section -->
+    <section class="hampers-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">For Business</span>
+                <h2 class="section-title">Corporate Hampers</h2>
+                <p class="section-subtitle">Impress clients and partners with sophisticated chocolate gifts</p>
+            </div>
+            <div class="hampers-grid">
+                <div class="hamper-card" data-hamper="Executive Suite" data-description="A refined selection of 24 handcrafted chocolates featuring our signature dark, milk, and white varieties. Presented in a sleek black gift box with gold foil detailing." data-image="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=800&q=80">
+                    <div class="hamper-image">
+                        <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=600&q=80" alt="Executive Suite Hamper">
+                        <div class="hamper-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="hamper-content">
+                        <h3 class="hamper-name">Executive Suite</h3>
+                        <p class="hamper-tagline">Refined elegance for distinguished tastes</p>
+                    </div>
+                </div>
+                <div class="hamper-card" data-hamper="Boardroom Collection" data-description="An impressive assortment of 36 premium chocolates showcasing our entire range. Includes rare single-origin selections and exclusive seasonal flavors." data-image="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=800&q=80">
+                    <div class="hamper-image">
+                        <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=600&q=80" alt="Boardroom Collection Hamper">
+                        <div class="hamper-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="hamper-content">
+                        <h3 class="hamper-name">Boardroom Collection</h3>
+                        <p class="hamper-tagline">Make a lasting impression</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Festive Hampers Section -->
+    <section class="hampers-section festive">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Celebrations</span>
+                <h2 class="section-title">Festive Hampers</h2>
+                <p class="section-subtitle">Celebrate special moments with exquisite chocolate gifts</p>
+            </div>
+            <div class="hampers-grid">
+                <div class="hamper-card" data-hamper="Grand Celebration" data-description="A magnificent spread of 48 chocolates perfect for festive occasions. Features our most beloved flavors including champagne truffles, salted caramel, and raspberry ganache." data-image="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80">
+                    <div class="hamper-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Grand Celebration Hamper">
+                        <div class="hamper-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="hamper-content">
+                        <h3 class="hamper-name">Grand Celebration</h3>
+                        <p class="hamper-tagline">Joy in every bite</p>
+                    </div>
+                </div>
+                <div class="hamper-card" data-hamper="Winter Wonderland" data-description="A seasonal masterpiece featuring 30 chocolates infused with winter spices, peppermint, and gingerbread flavors. Includes our signature gold-dusted truffles." data-image="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=800&q=80">
+                    <div class="hamper-image">
+                        <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600&q=80" alt="Winter Wonderland Hamper">
+                        <div class="hamper-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="hamper-content">
+                        <h3 class="hamper-name">Winter Wonderland</h3>
+                        <p class="hamper-tagline">Seasonal magic captured in chocolate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Hampers Section -->
+    <section class="hampers-section custom">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Bespoke</span>
+                <h2 class="section-title">Custom Hampers</h2>
+                <p class="section-subtitle">Create your own unique chocolate experience</p>
+            </div>
+            <div class="hampers-grid">
+                <div class="hamper-card" data-hamper="Personalized Selection" data-description="Design your perfect hamper by selecting from our entire chocolate collection. Choose your preferred box style, ribbon color, and include a personalized message." data-image="https://images.unsplash.com/photo-1548907040-4baa42d10919?w=800&q=80">
+                    <div class="hamper-image">
+                        <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?w=600&q=80" alt="Personalized Selection Hamper">
+                        <div class="hamper-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="hamper-content">
+                        <h3 class="hamper-name">Personalized Selection</h3>
+                        <p class="hamper-tagline">Your vision, our craftsmanship</p>
+                    </div>
+                </div>
+                <div class="hamper-card" data-hamper="Brand Collaboration" data-description="Exclusive custom hampers designed for corporate branding. Features your logo on the packaging, custom ribbon colors, and tailored chocolate selections." data-image="https://images.unsplash.com/photo-1575377427642-087cf684f29d?w=800&q=80">
+                    <div class="hamper-image">
+                        <img src="https://images.unsplash.com/photo-1575377427642-087cf684f29d?w=600&q=80" alt="Brand Collaboration Hamper">
+                        <div class="hamper-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="hamper-content">
+                        <h3 class="hamper-name">Brand Collaboration</h3>
+                        <p class="hamper-tagline">Your brand, our premium touch</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <span class="section-tag">Ready to Order?</span>
+                <h2 class="section-title">Let's Create Your Perfect Hamper</h2>
+                <p class="contact-text">Contact us on WhatsApp for custom orders, bulk pricing, and personalized recommendations.</p>
+                <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I'm%20interested%20in%20your%20chocolate%20hampers%20from%20Artisian%20Treats.%20Please%20share%20details." class="whatsapp-btn" target="_blank">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Enquire on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+<div class="footer-brand">
+    <span class="logo">Artisian Treats</span>
+    <p class="footer-tagline">Premium Chocolate Excellence</p>
+</div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="collection.html">Chocolates</a>
+                    <a href="hampers.html">Hampers</a>
+                    <a href="who-we-serve.html">Who We Serve</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; 2024 Artisian Treats. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Hamper Modal -->
+    <div class="modal-overlay" id="hamperModal">
+        <div class="modal hamper-modal">
+            <button class="modal-close" id="hamperModalClose">&times;</button>
+            <div class="modal-image">
+                <img id="hamperModalImage" src="" alt="Hamper Image">
+            </div>
+            <div class="modal-content">
+                <h2 class="modal-title" id="hamperModalTitle"></h2>
+                <p class="modal-description" id="hamperModalDescription"></p>
+                <a href="#" class="modal-whatsapp-btn" id="hamperModalWhatsapp" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Enquire on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
